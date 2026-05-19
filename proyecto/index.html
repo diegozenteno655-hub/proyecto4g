@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda Tech</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h1>Tienda Tech</h1>
+
+            <button id="menu-btn">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <ul id="menu">
+                <li><a href="#">Inicio</a></li>
+                <li><a href="#">Productos</a></li>
+                <li><a href="#">Galería</a></li>
+                <li><a href="#">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="hero">
+            <h2>La mejor tecnología para ti</h2>
+            <p>Encuentra productos modernos al mejor precio.</p>
+        </section>
+
+        <section class="galeria">
+            <h2>Galería de Productos</h2>
+
+            <img id="galeria-img" src="img/producto1.jpg" alt="Producto">
+        </section>
+
+        <section class="contacto">
+            <h2>Formulario de Contacto</h2>
+
+            <form id="formulario">
+
+                <input type="text" placeholder="Nombre" required>
+
+                <input type="email" placeholder="Correo electrónico" required>
+
+                <textarea placeholder="Comentario" required></textarea>
+
+                <button type="submit">Enviar</button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+
+        <h3>Síguenos en redes sociales</h3>
+
+        <div class="redes">
+
+            <i class="fa-brands fa-instagram icono" id="instagram"></i>
+
+            <i class="fa-brands fa-tiktok icono" id="tiktok"></i>
+
+            <i class="fa-brands fa-whatsapp icono" id="whatsapp"></i>
+
+        </div>
+
+    </footer>
+
+    <script src="js/app.js"></script>
+
+</body>
+</html>
